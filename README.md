@@ -6,4 +6,4 @@ $$Итог = 0.6 * Накоп + 0.4 * Экз$$
 #### Важные моменты
 * Экзамен блокирующий. Необходимо получить оценку >= 4 из 10.
 * Автомат есть. Условие автомата: Накоп >= 8 & Проект >= 4.
-* [Таблица](https://docs.google.com/spreadsheets/d/1cYeEiCMukPE6iWRrN4Ih7U9TC-S5yErM19b1_MOgpS8/edit?usp=sharing) оценок
+* [Таблица](https://docs.google.com/spreadsheets/d/1MD02NZgeI09vCCNyvOCus5WvXrL6fT-LlHwr_wdgppo/edit?usp=sharing) оценок
